@@ -8,3 +8,4 @@ class Ketoanvien extends Nhanvien {
         super(maso , hoten , luongCB);
     }
 }
+
